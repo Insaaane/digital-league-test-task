@@ -49,3 +49,6 @@ npm run type-check
 npm run lint
 ```
 
+## Ссылка на стенд
+
+https://digital-league-test-task.netlify.app/
