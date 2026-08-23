@@ -1,48 +1,51 @@
-# .
+# Интерактивная карта объектов
 
-This template should help get you started developing with Vue 3 in Vite.
+Тестовое задание для [Digital League](https://digitalleague.ru/).
 
-## Recommended IDE Setup
+Одностраничное приложение на Vue 3 с интерактивной картой OpenStreetMap и синхронизированным списком геообъектов.
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## Стек
 
-## Recommended Browser Setup
+- Vue 3 и Composition API;
+- TypeScript;
+- Vite;
+- Pinia;
+- Leaflet и OpenStreetMap;
+- Element Plus и Element Plus Icons;
+- CSS.
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+## Локальный запуск
 
-## Type Support for `.vue` Imports in TS
-
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
+Установить зависимости:
 
 ```sh
 npm install
 ```
 
-### Compile and Hot-Reload for Development
+Запустить dev-сервер:
 
 ```sh
 npm run dev
 ```
 
-### Type-Check, Compile and Minify for Production
+## Production-сборка
+
+Собрать приложение:
 
 ```sh
 npm run build
 ```
 
-### Lint with [ESLint](https://eslint.org/)
+Проверить production-сборку локально:
 
 ```sh
+npm run preview
+```
+
+Дополнительные проверки:
+
+```sh
+npm run type-check
 npm run lint
 ```
+

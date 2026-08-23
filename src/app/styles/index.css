@@ -1,0 +1,33 @@
+@import 'element-plus/dist/index.css';
+@import 'leaflet/dist/leaflet.css';
+
+:root {
+  color: var(--el-text-color-primary);
+  background: var(--el-bg-color-page);
+  font-family: var(--el-font-family);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  width: 100%;
+  min-width: 320px;
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow: hidden;
+  background: var(--el-bg-color-page);
+}
+
+button,
+input {
+  font: inherit;
+}
